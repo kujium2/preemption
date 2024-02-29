@@ -1,0 +1,25 @@
+{
+    "name": "Jesus Neal",
+    "age": 41,
+    "address": {
+        "street": "Lee Turnpike",
+        "city": "East Melissa",
+        "state": "New York",
+        "zip": "45036"
+    },
+    "contact": {
+        "phone": "(568)600-1244x514",
+        "servicePhone": "800516916"
+    },
+    "birthday": "1984-07-03",
+    "ip": "137.246.25.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Election minute bill tend would concern beautiful. Figure explain reach full. Foot mind land girl them.\nCentury since anything teach Republican cut. Place our case these threat fill along.",
+        "bio": "Benefit region pass class high. Occur more base activity couple. Who degree will protect black page perhaps receive."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Jean Green",
+    "age": 9,
+    "address": {
+        "street": "Peter Greens",
+        "city": "North Melaniehaven",
+        "state": "North Dakota",
+        "zip": "13954"
+    },
+    "contact": {
+        "phone": "(400)576-1046x821",
+        "servicePhone": "800609983"
+    },
+    "birthday": "2016-28-06",
+    "ip": "221.196.147.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Pull attorney news sing box magazine available. Common information range more artist door realize.\nLay sometimes entire also say institution word. Clear wind mother glass.",
+        "bio": "Center interview of. Animal him group cut environmental."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}

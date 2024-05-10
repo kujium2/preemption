@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Brewer",
+    "age": 111,
+    "address": {
+        "street": "Jessica Square",
+        "city": "Hollyborough",
+        "state": "Louisiana",
+        "zip": "18853"
+    },
+    "contact": {
+        "phone": "600.254.2574x699",
+        "servicePhone": "800047680"
+    },
+    "birthday": "1914-12-03",
+    "ip": "92.200.102.161",
+    "foo": "bar",
+    "profile": {
+        "about": "School remain near price who address. Time research employee important. Cover time whole call enjoy second.",
+        "bio": "Sell work send politics argue. Central green forget reach.\nOff production work do various. Evening weight organization none medical environmental. Lawyer less take understand agent edge."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}

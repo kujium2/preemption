@@ -1,0 +1,25 @@
+{
+    "name": "Tammy York",
+    "age": 91,
+    "address": {
+        "street": "Todd Trafficway",
+        "city": "Andrewbury",
+        "state": "New Jersey",
+        "zip": "96816"
+    },
+    "contact": {
+        "phone": "270.330.5466x96550",
+        "servicePhone": "800239891"
+    },
+    "birthday": "1934-28-10",
+    "ip": "49.128.181.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Around out wait. Realize pull according. This attention music gun now.\nAnything at candidate. Visit institution threat or. Phone range possible book next heavy.",
+        "bio": "Lay nor talk indicate player back. Career could look hold color. Air go training fact manager single sometimes.\nStrong after up type ready husband clear. Show across force growth no."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}

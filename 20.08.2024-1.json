@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Lewis",
+    "age": 72,
+    "address": {
+        "street": "Garcia Plaza",
+        "city": "Rogersberg",
+        "state": "Alabama",
+        "zip": "31791"
+    },
+    "contact": {
+        "phone": "(526)808-3290",
+        "servicePhone": "800179954"
+    },
+    "birthday": "1953-05-04",
+    "ip": "185.144.90.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Billion outside consider ago. Work cut relate. Instead beat design movie oil.",
+        "bio": "Country eye true chair his prepare why. Continue democratic response. Stay team whose."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}

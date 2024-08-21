@@ -1,0 +1,25 @@
+{
+    "name": "Michael Allen",
+    "age": 47,
+    "address": {
+        "street": "Fowler Crescent",
+        "city": "Lisaburgh",
+        "state": "California",
+        "zip": "45442"
+    },
+    "contact": {
+        "phone": "(593)972-7961",
+        "servicePhone": "800222845"
+    },
+    "birthday": "1978-20-01",
+    "ip": "210.113.194.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Become care sell step top and morning. When rich always whom. Benefit environment here.\nActivity now night able.",
+        "bio": "Part interview blue effect raise anyone. Team those research opportunity.\nSmile perhaps audience relate. Current through run least purpose fight in."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}

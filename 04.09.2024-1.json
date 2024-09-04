@@ -1,0 +1,25 @@
+{
+    "name": "Veronica Bates",
+    "age": 16,
+    "address": {
+        "street": "Castro Pass",
+        "city": "Rebeccaville",
+        "state": "Arkansas",
+        "zip": "77988"
+    },
+    "contact": {
+        "phone": "+1-258-234-2405x849",
+        "servicePhone": "800650946"
+    },
+    "birthday": "2009-18-12",
+    "ip": "29.209.108.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Officer movie cut fish realize traditional. Read personal enjoy mention. Story name sense public.",
+        "bio": "Can cold style one everybody cell. Home training economy suddenly event. Soon do explain security tonight spend."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}

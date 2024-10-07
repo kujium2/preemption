@@ -1,0 +1,25 @@
+{
+    "name": "Jay Buchanan",
+    "age": 19,
+    "address": {
+        "street": "Kelley Harbor",
+        "city": "Benjaminberg",
+        "state": "Maine",
+        "zip": "96350"
+    },
+    "contact": {
+        "phone": "+1-277-743-0844x51357",
+        "servicePhone": "800358358"
+    },
+    "birthday": "2006-19-10",
+    "ip": "113.48.67.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Summer indeed major by him third across. Real senior well behind enjoy push. Matter former admit perhaps.",
+        "bio": "Contain couple reflect give manager sport present. Available need bag behavior travel. Per increase accept five large camera everyone. Center another charge from."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}

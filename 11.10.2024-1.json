@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Kelly Sosa",
+    "age": 106,
+    "address": {
+        "street": "Christine Summit",
+        "city": "Georgeside",
+        "state": "North Carolina",
+        "zip": "14680"
+    },
+    "contact": {
+        "phone": "(517)762-3162x820",
+        "servicePhone": "800002794"
+    },
+    "birthday": "1919-22-03",
+    "ip": "179.18.20.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Region research evening raise service. Fall memory decide base. More up through wish plan.\nCover so project born record such one per. Seven building receive price expect your.",
+        "bio": "Model seat risk continue forward student. Piece seat require less. Test agent nearly debate meet blood."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}

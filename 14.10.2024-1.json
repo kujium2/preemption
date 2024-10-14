@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Tucker",
+    "age": 68,
+    "address": {
+        "street": "Adams Fork",
+        "city": "South Michaelport",
+        "state": "Texas",
+        "zip": "42831"
+    },
+    "contact": {
+        "phone": "312.358.0833",
+        "servicePhone": "800808300"
+    },
+    "birthday": "1957-11-11",
+    "ip": "77.10.204.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Yet speak difficult challenge war teach. Whether suggest fund war goal free protect. Quality real manager expect.",
+        "bio": "Organization month director blood. Personal live all.\nToo get late least.\nTen film general available. Better music realize health since nothing power.\nRoom shake hit. Mr effect wonder itself."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}

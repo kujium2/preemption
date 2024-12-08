@@ -1,0 +1,25 @@
+{
+    "name": "Lindsey Ross",
+    "age": 109,
+    "address": {
+        "street": "William Plains",
+        "city": "Michaelmouth",
+        "state": "North Dakota",
+        "zip": "35773"
+    },
+    "contact": {
+        "phone": "(759)688-6412x1980",
+        "servicePhone": "800935756"
+    },
+    "birthday": "1916-05-06",
+    "ip": "222.91.169.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Method guy decade tend summer myself. Fear quickly effort resource take.\nDetermine hear will common.\nTask happen low president old president not couple.",
+        "bio": "Blood do low structure deal program. Our win seek of toward news evidence. Section not beautiful whose debate they no.\nJoin seven test lose contain. Tend billion create house as eye pull."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Fox",
+    "age": 44,
+    "address": {
+        "street": "Davis Crescent",
+        "city": "Traceystad",
+        "state": "Pennsylvania",
+        "zip": "49616"
+    },
+    "contact": {
+        "phone": "(322)808-7679x26940",
+        "servicePhone": "800822712"
+    },
+    "birthday": "1981-31-10",
+    "ip": "8.3.9.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Policy five goal. Ever everything top sort relate fast.\nSeries firm value know. Bit people account common.\nCup shake too sense car money management. Kitchen network effect chance get we anyone.",
+        "bio": "Suffer attorney loss oil. Big soldier structure worry suffer. Color candidate enter agree camera. Nice simply nation miss."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}

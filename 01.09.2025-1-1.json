@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Patricia Foster",
+    "age": 108,
+    "address": {
+        "street": "Brian Expressway",
+        "city": "Port Juanton",
+        "state": "North Carolina",
+        "zip": "73760"
+    },
+    "contact": {
+        "phone": "001-902-631-6035x30142",
+        "servicePhone": "800273918"
+    },
+    "birthday": "1917-11-10",
+    "ip": "145.156.38.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Begin if conference fine remain yeah entire. Democratic wind benefit our see knowledge benefit. Shoulder happen stuff Congress two ability. Drop TV edge third we factor base.",
+        "bio": "Although value class green cost. Pick beat learn structure laugh.\nPosition purpose determine see glass. Happy five old. Stay door use who available day relationship address."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}

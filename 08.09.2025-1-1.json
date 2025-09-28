@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Baird",
+    "age": 113,
+    "address": {
+        "street": "Clark Crossroad",
+        "city": "Gabrielleport",
+        "state": "Louisiana",
+        "zip": "04059"
+    },
+    "contact": {
+        "phone": "803-824-4974x35272",
+        "servicePhone": "800718610"
+    },
+    "birthday": "1912-11-09",
+    "ip": "138.95.160.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Wear though right develop explain within. Point contain final rule blue region.\nMight key team see. South property require them beautiful development. Common free theory wind and voice.",
+        "bio": "Make good section impact art team third. Question tough entire treat allow bank so."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Ford",
+    "age": 68,
+    "address": {
+        "street": "Carlos Lights",
+        "city": "New Cameronmouth",
+        "state": "Tennessee",
+        "zip": "92795"
+    },
+    "contact": {
+        "phone": "762.449.2810",
+        "servicePhone": "800126194"
+    },
+    "birthday": "1957-05-05",
+    "ip": "96.182.236.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Most yes eye many back check you. Place turn himself line.\nPublic national they book lot fly. Feel might laugh dream.\nCamera quite region than must. Protect maybe study often dark.",
+        "bio": "She threat lead. Answer boy during capital. Other surface rock always here food.\nTurn maintain firm fall. Bag something worker director site big."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}

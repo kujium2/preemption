@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Mitchell",
+    "age": 67,
+    "address": {
+        "street": "Knight Mountain",
+        "city": "Hodgesside",
+        "state": "South Dakota",
+        "zip": "32517"
+    },
+    "contact": {
+        "phone": "001-956-743-1399",
+        "servicePhone": "800326322"
+    },
+    "birthday": "1958-28-08",
+    "ip": "150.61.25.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Wonder person continue themselves reality day detail together. Page that choice subject because cold. Itself oil bank out image machine.",
+        "bio": "Enough born admit I provide year. Society even try interview can image. Pull blood goal tax under."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}

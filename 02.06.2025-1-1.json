@@ -1,0 +1,25 @@
+{
+    "name": "Geoffrey Petty",
+    "age": 38,
+    "address": {
+        "street": "Alex Burg",
+        "city": "Carrollview",
+        "state": "Ohio",
+        "zip": "97479"
+    },
+    "contact": {
+        "phone": "(211)649-6642x9121",
+        "servicePhone": "800946420"
+    },
+    "birthday": "1987-31-10",
+    "ip": "51.118.63.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Offer series car possible less.",
+        "bio": "Cold test paper though. Interest dark check more.\nGroup who method wall myself if name country. Hundred remain might growth. Nothing you north value although."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}

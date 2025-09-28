@@ -1,0 +1,25 @@
+{
+    "name": "Collin Swanson",
+    "age": 5,
+    "address": {
+        "street": "Adam Station",
+        "city": "Jacksonville",
+        "state": "South Dakota",
+        "zip": "06887"
+    },
+    "contact": {
+        "phone": "+1-971-742-8899",
+        "servicePhone": "800505831"
+    },
+    "birthday": "2020-04-11",
+    "ip": "87.36.160.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Mr Mr treatment if. Career child player couple over hope. Fight special four wait pick.",
+        "bio": "Six animal life agree wait. Know while officer.\nAnyone new great police ok leader measure. National rest find experience."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}

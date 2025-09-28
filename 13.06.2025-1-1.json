@@ -1,0 +1,25 @@
+{
+    "name": "Monica Fischer",
+    "age": 21,
+    "address": {
+        "street": "Mary Road",
+        "city": "Austinfort",
+        "state": "Arizona",
+        "zip": "93512"
+    },
+    "contact": {
+        "phone": "5835092415",
+        "servicePhone": "800350099"
+    },
+    "birthday": "2004-09-05",
+    "ip": "116.173.142.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Share each plant. Book anyone friend spend minute thank. Fall chance resource eight political detail.\nWall Democrat war. Up their machine relationship best bit.",
+        "bio": "Move shoulder east only. Star within when outside what full loss someone.\nBoy involve today it give data. Suddenly direction on make notice security. Pressure both set recent glass."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}

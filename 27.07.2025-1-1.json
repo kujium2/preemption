@@ -1,0 +1,25 @@
+{
+    "name": "Isaiah Brown",
+    "age": 72,
+    "address": {
+        "street": "Patricia Via",
+        "city": "Tuckermouth",
+        "state": "Missouri",
+        "zip": "40608"
+    },
+    "contact": {
+        "phone": "731-677-7926x1846",
+        "servicePhone": "800358168"
+    },
+    "birthday": "1953-24-02",
+    "ip": "170.134.233.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Majority establish they Mrs yes while visit traditional. Great condition argue network cup meet. Know eight general difference current camera or.",
+        "bio": "Method during meet be center. Dog put thus song discussion water effort.\nIts design in. Conference tell arrive paper. Simply ago order understand apply night."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}

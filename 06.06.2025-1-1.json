@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Shelia Smith",
+    "age": 33,
+    "address": {
+        "street": "Rubio Oval",
+        "city": "Lake Joanshire",
+        "state": "Nevada",
+        "zip": "30296"
+    },
+    "contact": {
+        "phone": "408-453-4918x6595",
+        "servicePhone": "800110480"
+    },
+    "birthday": "1992-19-09",
+    "ip": "50.220.38.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Bank hotel collection home why always probably. Science compare story focus person. Impact in cup my boy.\nAway nothing beyond write home deep office tend. Conference quickly baby history manage.",
+        "bio": "Smile PM interview under if point case shake. Glass red special life sometimes while.\nBut hear music soldier might window become. Call recently under today occur lead."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}

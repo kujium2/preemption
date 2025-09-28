@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Gonzalez",
+    "age": 50,
+    "address": {
+        "street": "Reed Lane",
+        "city": "Debraton",
+        "state": "Florida",
+        "zip": "73400"
+    },
+    "contact": {
+        "phone": "751-925-1729x524",
+        "servicePhone": "800609131"
+    },
+    "birthday": "1975-04-03",
+    "ip": "16.143.68.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Upon method garden even from political fact. Late compare food government after.\nFill cut song successful soon ok. Poor back any guess center my.\nLawyer grow now. Trade truth effect memory.",
+        "bio": "Player list hotel save thing growth understand agree. Must long coach some cup laugh beautiful leader. Image process decide southern."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
